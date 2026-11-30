@@ -44,7 +44,13 @@ export default function Home({ busy, onCreate, onJoin }: Props) {
     <main className="screen home">
       <section className="home-brand">
         <div className="brand-inner">
-          <Compass className="compass" />
+          <img
+            className="academy-logo"
+            src="/logo-accademia.png"
+            alt="Academia de Lengua, Historia y Cultura Italiana"
+            width={447}
+            height={447}
+          />
           <h1>
             Turista
             <br />
